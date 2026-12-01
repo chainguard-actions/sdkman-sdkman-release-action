@@ -4,8 +4,13 @@
   "version": "v1.0.0",
   "commit_sha": "92ab12086a18d531353f9a032eca59a8f9f7d161",
   "url": "https://github.com/sdkman/sdkman-release-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/sdkman/sdkman-release-action/v1.0.0/sha256-9611acd51b14ee28ecc9c65d9ea93ddd428f4f25308b1f71face9f67c9fee52a.tar.gz",
+    "sha256": "9611acd51b14ee28ecc9c65d9ea93ddd428f4f25308b1f71face9f67c9fee52a",
+    "size_bytes": 508542
+  }
 }
